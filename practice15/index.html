@@ -1,0 +1,65 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Список фильмов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="film-form">
+        <label>Название:</label>
+        <input type="text" class="title" name="title">
+        <p class="field-error" data-error="title"></p>
+
+        <label>Жанр:</label>
+        <input type="text" class="genre" name="genre">
+        <p class="field-error" data-error="genre"></p>
+
+        <label>Год:</label>
+        <input type="text" class="release-year" name="releaseYear">
+        <p class="field-error" data-error="releaseYear"></p>
+
+        <input type="checkbox" class="is-watched" name="isWatched">
+        <label>Успели посмотреть?</label>
+
+        <input type="submit" value="Добавить фильм">
+    </form>
+
+    <form class="filter-form">
+        <label>Название:</label>
+        <input type="text" class="filter-title" name="title">
+
+        <label>Жанр:</label>
+        <input type="text" class="filter-genre" name="genre">
+
+        <label>Год:</label>
+        <input type="text" class="filter-year" name="releaseYear">
+
+        <label>Статус просмотра:</label>
+        <select class="filter-watched" name="isWatched">
+            <option value="">Все фильмы</option>
+            <option value="true">Просмотренные</option>
+            <option value="false">Непросмотренные</option>
+        </select>
+
+        <input type="submit" value="Найти">
+        <button type="button" class="reset-filters">Сбросить фильтры</button>
+    </form>
+
+    <button type="button" class="delete-all">Удалить все фильмы</button>
+
+    <table class="film-table">
+        <thead>
+            <tr>
+                <th>Название</th>
+                <th>Жанр</th>
+                <th>Год</th>
+                <th>Успели посмотреть?</th>
+                <th>Действие</th>
+            </tr>
+        </thead>
+        <tbody class="film-tbody"></tbody>
+    </table>
+
+    <script src="index.js"></script>
+</body>
+</html>
